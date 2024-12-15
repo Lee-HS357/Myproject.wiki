@@ -1,6 +1,6 @@
 # AI기반의 카메라를 용한 교통표지판 인식 앱 (2024-10-1~2024-11-30)
 ## UML
-
+[https://github.com/Lee-HS357/Myproject/issues/6](https://github.com/Lee-HS357/Myproject/issues/6)
 ## 프로젝트 목표 및 설명
 ### 데이터 수집 및 전처리:
 * 다양한 종류와 크기의 교통 반응 이미지를 수집
