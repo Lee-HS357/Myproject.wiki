@@ -1,6 +1,6 @@
 # TensorFlow를 사용한 숫자 인식 앱 (2024-11-29~2024-11-30)
 ## UML
-
+https://github.com/Lee-HS357/Myproject/issues/12
 ## 프로젝트 목표 및 설명
 ### 데이터 수집 및 전처리
 * MNIST 데이터셋을 사용하여 0~9 숫자 학습.
