@@ -1,4 +1,4 @@
-# TensorFlow를 사용한 숫자 인식 앱 (2024-11-29~2024-11-30)
+# TensorFlow를 사용한 숫자 인식 앱 (2024-11-26~2024-11-28)
 ## UML
 https://github.com/Lee-HS357/Myproject/issues/12
 ## 프로젝트 목표 및 설명
