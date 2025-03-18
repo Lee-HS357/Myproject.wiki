@@ -19,3 +19,8 @@
 ## 업무
 * 데이터셋 정리 및 모델 학습 
 * 앱 디자인 및 개발
+
+## 코드
+* XML [https://github.com/Lee-HS357/Myproject/issues/9]
+* 메인 JAVA 코드 [https://github.com/Lee-HS357/Myproject/issues/11]
+* 캔버스 코드 [https://github.com/Lee-HS357/Myproject/issues/10]
