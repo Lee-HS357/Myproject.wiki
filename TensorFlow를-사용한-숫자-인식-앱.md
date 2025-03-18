@@ -21,6 +21,6 @@
 * 앱 디자인 및 개발
 
 ## 코드
-* XML [https://github.com/Lee-HS357/Myproject/issues/9]
-* 메인 JAVA 코드 [https://github.com/Lee-HS357/Myproject/issues/11]
-* 캔버스 코드 [https://github.com/Lee-HS357/Myproject/issues/10]
+* XML https://github.com/Lee-HS357/Myproject/issues/9
+* 메인 JAVA 코드 https://github.com/Lee-HS357/Myproject/issues/11
+* 캔버스 코드 https://github.com/Lee-HS357/Myproject/issues/10
